@@ -164,15 +164,6 @@ flowchart LR
 
 </div>
 
-<p align="center">
-  <a href="https://github.com/jo-mita/DulcePan">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jo-mita&repo=DulcePan&theme=tokyonight&hide_border=true&locale=es" alt="DulcePan"/>
-  </a>
-  <a href="https://github.com/jo-mita/Moto-Repuestos-RD">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jo-mita&repo=Moto-Repuestos-RD&theme=tokyonight&hide_border=true&locale=es" alt="Moto-Repuestos-RD"/>
-  </a>
-</p>
-
 ---
 
 ## 🎓 Formación académica
@@ -195,16 +186,16 @@ flowchart LR
 ## 📊 Estadísticas en GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jo-mita&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jo-mita&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jo-mita&theme=tokyonight" alt="Resumen del perfil"/>
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jo-mita&theme=tokyonight" alt="Estadísticas"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jo-mita&theme=tokyonight" alt="Lenguajes más usados"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=jo-mita&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jo-mita&theme=tokyo-night&hide_border=true&area=true" alt="Gráfica de actividad"/>
 </p>
 
 ---
